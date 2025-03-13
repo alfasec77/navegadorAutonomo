@@ -1,0 +1,19 @@
+# GUIce  Framework
+PyQt6>=6.0.0
+# Alternative: PyQt5>=5.15.0
+
+# Browser Use Framework
+browser-use>=0.1.0
+
+# LangChain and OpenAI
+langchain-openai>=0.0.1
+langchain>=0.1.0
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# Async Support
+asyncio>=3.4.3
+
+# HTTP Requests
+requests>=2.28.0
